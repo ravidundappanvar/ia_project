@@ -1,0 +1,15 @@
+{
+    "name": "ravim/ia-project",
+    "authors": [
+        {
+            "name": "ravidundappanvar",
+            "email": "ravidundappanvar@gmail.com"
+        }
+    ],
+    "require": {},
+    "config": {
+        "audit": {
+            "block-insecure": false
+        }
+    }
+}
